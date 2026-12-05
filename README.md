@@ -4,15 +4,15 @@
 
 ## 安装
 
-适用于 DSH `0.2.2-rc.1` 的 `web` 配置和 JSONL 会话存储。克隆仓库后，用 DSH 的插件管理命令加载本地目录。
+适用于 DSH `0.2.2-rc.1` 的 `web` 配置和 JSONL 会话存储。在 DSH 的「插件」页面添加包名 `dsh-web-session-delete`，或运行以下命令。
 
 ```sh
-git clone https://github.com/HuangYanQwQ/dsh-session-delete.git
-cd dsh-session-delete
-dsh plugin --profile web add "$(pwd)"
+dsh plugin --profile web add dsh-web-session-delete
 ```
 
-重新打开 DSH Web 页面后，会话菜单会显示新入口。可在「插件」页面停用或移除插件。
+如果此前通过本地包或 Git 安装过同一插件，从「插件」页面移除旧的本地或 Git 版本后再添加 npm 版。这两个来源使用同一个 DSH 插件 ID。
+
+在 DSH 启用「自定义插件索引」后，也可将此链接添加到「发现」的索引源。[会话删除插件索引](https://cdn.jsdelivr.net/npm/dsh-web-session-delete@1.0.0/dsh-index.json)
 
 ## 删除行为
 

@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: 'dsh-session-delete',
+  id: 'dsh-web-session-delete',
   factory(require) {
     const { createElement: h, useLayoutEffect, useRef, useSyncExternalStore } = require('react')
     const namespace = 'sessionDelete'

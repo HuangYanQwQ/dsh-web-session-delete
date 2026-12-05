@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "DSH 会话删除插件",
+    "en": "DSH session deletion"
+  },
+  "plugins": [
+    {
+      "name": "dsh-web-session-delete",
+      "title": {
+        "zh": "删除会话",
+        "en": "Delete session"
+      },
+      "description": {
+        "zh": "在侧栏会话菜单中添加「删除此会话」，确认后永久删除该会话的本地记录。",
+        "en": "Permanently remove a local conversation from its sidebar menu after confirmation."
+      },
+      "icon": "./icon.svg",
+      "author": "HuangYanQwQ",
+      "homepage": "https://github.com/HuangYanQwQ/dsh-web-session-delete#readme",
+      "repository": {
+        "url": "https://github.com/HuangYanQwQ/dsh-web-session-delete"
+      },
+      "keywords": [
+        "dsh-plugin",
+        "deepseek-harness",
+        "session-management"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796493034,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}
